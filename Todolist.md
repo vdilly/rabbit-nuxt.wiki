@@ -24,27 +24,34 @@
 - [ ] npm install
 - [ ] .env
 ```
-GRIDSOME_SITE_URL=http://localhost:8080  (adresse du site, ici pour le local)
-GRIDSOME_WP_URL : https://vdillyprod.tech/monprojet  (adresse du vrai WP)
-GRIDSOME_WP_PROD_URL=    (laisser vide pour l'instant)
-GRIDSOME_WP_PREPROD_URL=    (laisser vide pour l'instant)
+NODE_ENV="prod"
+DEV_TOOLS="true"
 
-Ces valeurs servent au find & replace des url provenant de la BDD WP (fonction parseWpUrl dans gridsome)
-GRIDSOME_WP_PERSO_URL=https://vdillyprod.tech/monprojet
-GRIDSOME_WP_LOCAL_URL=http://wordpress.local
-GRIDSOME_WP_FRAMEWORK_URL=https://vdillyprod.tech/rabbit/admin
+WP_API_URL_dis="https://vdillyprod.tech/rabbit2/wp-json"
+WP_API_URL="http://rabbit.local/wp-json"
+SITE_URL="http://localhost:3000"
+
+WP_URL="https://vdillyprod.tech/rabbit2"
+WP_RABBIT1_URL="https://vdillyprod.tech/rabbit/admin"
+WP_LOCAL_URL="http://rabbit.local"
+IMAGE_URL="https://vdillyprod.tech/rabbit2"
+
+Partie mailjet :
+ADMIN_EMAIL=""
+CONTACT_SENDER=""
+SITE_NAME=""
+MAILJET_PUBLIC_KEY=""
+MAILJET_PRIVATE_KEY=""
 ```
 - [ ] netlify.toml, même valeur sauf
-```GRIDSOME_SITE_URL = "https://monprojet.vdillyprod.tech"```
+```SITE_URL = "https://rabbit2.netlify.app"```
 - [ ] /static/_redirects le /admin
 - [ ] Changer sitename dans gridsome.config.js
 ### Build Netlify
 - [ ] Créer un compte netlify pour le client
 - [ ] Netlify: créer site via github
 - [ ] Editer le nom du site
-- [ ] Custom domain: monprojet.vdillyprod.tech
-- [ ] Trigger verify dns configuration dans https (etape 3 du dashboard)
-- [ ] Hostinger: domain/zone dns => Cname : monprojet => monprojet.netlify.com
+- [ ] Custom domain: monprojet
 - [ ] [Configurer le hook WP](https://github.com/lukethacoder/wp-webhook-netlify-deploy#where-do-i-get-the-field-data-from)
 ### Plugins
 #### BackWpup
