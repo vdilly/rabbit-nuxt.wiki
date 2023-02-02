@@ -72,10 +72,11 @@ MAILJET_PRIVATE_KEY=""
 - [ ]  Netlify: créer site via github
 - [ ]  Editer le nom du site.netlify.app
 
+
 ### Formulaire Mailjet
 
 - [ ]  Créer un compte mailjet [vdilly.prod+client@gmail.com](mailto:vdilly.prod+client@gmail.com)
-- [ ]  Renseigner la clé public et privée dans .env et .toml
+- [ ]  Renseigner la clé public et privée dans .env et en variable sur netlify
 
 ---
 
