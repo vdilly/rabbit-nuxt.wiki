@@ -92,6 +92,8 @@ MAILJET_PRIVATE_KEY=""
 
 - [ ]  ADMIN_EMAIL ⇒ email du receiver des form chez le client
 - [ ]  CONTACT_SENDER ⇒ ??? Faut une adresse côté client validée sur mailjet ?
+- [ ]  Vérifier que les dev tools sont désactivés en prod
+
 
 ### BO
 
