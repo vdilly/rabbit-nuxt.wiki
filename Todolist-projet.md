@@ -23,13 +23,29 @@
 
 ```
 
+- [ ]  envoyer le wp_config.php à la main et le configurer
+```php
+define( 'DB_NAME', 'u691284750_rabbit2' );
+
+/** Utilisateur de la base de données MySQL. */
+define( 'DB_USER', 'u691284750_rabbit2' );
+
+/** Mot de passe de la base de données MySQL. */
+define( 'DB_PASSWORD', 'MOTDEPASSE' );
+
+/** Adresse de l’hébergement MySQL. */
+define( 'DB_HOST', 'localhost' );
+
+/** Jeu de caractères à utiliser par la base de données lors de la création des tables. */
+define( 'DB_CHARSET', 'utf8mb4' );
+```
 - [ ]  Créer BDD dans hostinger, log dans keepass
-- [ ]  Importer la BDD rabbit2/__INIT
+- [ ]  Importer la BDD rabbit2/__INIT (pas dans le git, récup sur pc local ou ftp rabbit2)
 - [ ]  changer dans la table wp_options
 - [ ]  Accéder au site pour config wp-config distant
 - [ ]  dans le BO param/general/permaliens et enregistrer (pour activer API)
 - [ ]  Changer le mdp admin, log dans keepass
-- [ ]  Extraire __INIT/uploads sur le ftp dans wp-content/uploads
+- [ ]  Extraire __INIT/uploads sur le ftp dans wp-content/uploads (pas dans le git, récup sur pc local ou ftp rabbit2)
 
 ### Front local
 
