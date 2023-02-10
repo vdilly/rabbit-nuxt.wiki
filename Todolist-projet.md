@@ -101,7 +101,8 @@ MAILJET_PRIVATE_KEY=""
 - [ ]  [[Configurer le hook WP](https://github.com/lukethacoder/wp-webhook-netlify-deploy#where-do-i-get-the-field-data-from)](https://github.com/lukethacoder/wp-webhook-netlify-deploy#where-do-i-get-the-field-data-from)
 - [ ]  Désactiver easy populate post et virer les contenus de tests article et pages
 - [ ]  Changer le log de connexion editor pour la boîte
-- [ ]  Vérifier que le BO est épuré comme il faut pour l'éditor
+- [ ]  WP custom interface pour editor
+- [ ]  Favicon et logo de connexion dans wp custom interface
 
 ************************************Paramètres globaux************************************
 
