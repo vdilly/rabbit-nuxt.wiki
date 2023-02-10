@@ -10,7 +10,7 @@
 
 ### Wordpress hébergé
 
-**FTP : **
+**FTP :**
 - [ ]  Créer dossier ftp public_html hostinger
 - [ ]  Git ftp du Wordpress + git ftp init
 
@@ -41,7 +41,7 @@ define( 'DB_HOST', 'localhost' );
 define( 'DB_CHARSET', 'utf8mb4' );
 ```
 - [ ]  Extraire __INIT/uploads sur le ftp dans wp-content/uploads (pas dans le git, récup sur pc local ou ftp rabbit2)
-**BDD : **
+**BDD :**
 - [ ]  Créer BDD dans hostinger, log dans keepass
 - [ ]  Importer la BDD rabbit2/__INIT (pas dans le git, récup sur pc local ou ftp rabbit2)
 - [ ]  changer dans la table wp_options
